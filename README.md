@@ -4,12 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![.NET 10](https://img.shields.io/badge/.NET-10.0-512BD4)
 
-<!-- Visual asset pending: capture docs/images/console-blackjack-gameplay.gif
-     (one full round: menu, deal with the dealer's second card hidden, one
-     hit, dealer busts) in Windows Terminal and uncomment the image line
-     below. It is deliberately not linked until the file exists, so the
-     README never renders a broken image. -->
-<!-- ![A full round of Console Blackjack: the dealer shows one card, the player hits, and the dealer busts](docs/images/console-blackjack-gameplay.gif) -->
+![A hand of Console Blackjack in progress: the dealer's second card is hidden and the player, on 12, is asked to hit or stand](screenshots/gameplay.png)
 
 ## Description
 
@@ -78,10 +73,7 @@ The test suite is 36 xUnit cases, including rigged-deck games that
 cover blackjacks, busts, and the dealer standing on 17 and soft 17.
 Tests run in CI on Ubuntu and Windows.
 
-<!-- Visual asset pending: capture docs/images/deck-display.png (option 2:
-     a shuffled 52-card deck in four rows of thirteen) and uncomment the
-     image line below. -->
-<!-- ![The deck display: a shuffled 52-card deck in four rows of thirteen](docs/images/deck-display.png) -->
+![The deck display: a shuffled 52-card deck in four rows of thirteen, hearts and diamonds in red](screenshots/deck-display.png)
 
 ### Project layout
 
@@ -90,6 +82,8 @@ src/Blackjack.Core/   Cards, deck, hand values, and game rules.
                       No console I/O, so it is all unit-testable.
 src/Blackjack/        Console menu and display only.
 tests/Blackjack.Tests/ xUnit tests, including rigged-deck games.
+screenshots/          Real terminal captures (see screenshots/README.md)
+docs/workflows.md     What automation runs, when, and why
 ```
 
 ```mermaid

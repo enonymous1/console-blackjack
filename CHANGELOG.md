@@ -10,8 +10,26 @@
   Release with generated notes. Tags with a `-` suffix are marked
   as pre-releases. The README Deployment and Installation sections
   now describe the automated releases instead of the manual-only
-  process. No version bump in this change: the first release cut
-  from this workflow will be tagged from the current code.
+  process. No version bump in this change; first exercised by
+  the `v2.1.0` release.
+- **Dependencies bumped and Dependabot added (2026-12-06).**
+  GitHub Actions moved to their Node 24 majors (checkout v7,
+  setup-dotnet v6, upload-artifact v7, download-artifact v8,
+  softprops/action-gh-release v3) and the test trio to
+  Microsoft.NET.Test.Sdk 18.12.0, xunit 2.9.3, and
+  xunit.runner.visualstudio 4.0.2. Dependabot now opens one
+  grouped monthly PR per ecosystem (Actions, NuGet) instead of
+  one PR per dependency. CI gained read-only permissions and
+  concurrency cancellation; the release step now fails if no
+  zips match instead of publishing an empty release.
+- **Screenshots added.** `screenshots/` now holds real terminal
+  captures — a hand in progress (README hero) and the deck
+  display — replacing the commented-out visual-asset placeholders,
+  with capture notes in `screenshots/README.md`.
+- **Workflows documented.** `docs/workflows.md` explains the CI,
+  Release, and Dependabot automation — triggers, permissions, and
+  reasoning — and is to be updated in the same commit as any
+  workflow change.
 
 ## 2.1.0 — 2026-10-31: staff-review P0 fixes and README rewrite
 
